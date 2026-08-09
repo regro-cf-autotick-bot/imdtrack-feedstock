@@ -1,5 +1,5 @@
 {% set name = "imdtrack" %}
-{% set version = "0.2.8" %}
+{% set version = "0.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 4c8fbb7870a2454d60e60a5a142589449718a51f466068bd0fdb0fd3cbdab2a3
+  sha256: ef1849eeb48e21b973bf60dfa57a10c90547677d81e128aaa69a77a6a2b5c953
 
 build:
   noarch: python
